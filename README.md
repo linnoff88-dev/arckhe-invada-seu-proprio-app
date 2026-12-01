@@ -2,7 +2,7 @@
 
 # Invada seu próprio app — kit defensivo
 
-[![Invada seu próprio app](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/)
+[![Invada seu próprio app](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -39,7 +39,7 @@ O verificador faz um único GET, sem seguir redirecionamentos, sem login e sem e
 
 Use os [prompts de teste simulado e relatório visual](kit/prompts/pentest-do-seu-app.md) para organizar a revisão. Os [exemplos locais](kit/exemplos/) são demonstrativos e não têm backend. O exemplo vulnerável não executa scripts recebidos nem envia dados.
 
-[Endereço do guia](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/) — referência de publicação; a página do guia não faz parte deste kit.
+[Endereço do guia](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/index.html) — referência de publicação; a página do guia não faz parte deste kit.
 
 Python 3, sem dependências adicionais. Conteúdo autoral. Licença [MIT](LICENSE).
 
