@@ -199,7 +199,7 @@ Backup de la copia</pre></div>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Prepara staging</h3>
-    <p>Lee <a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/COMECE-AQUI.md">COMECE AQUI (en portugués)</a>. Registra autorización, URL, rutas permitidas y responsable. Confirma los requisitos previos de arriba; nunca uses producción.</p>
+    <p>Lee <a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/COMECE-AQUI.md">COMECE AQUI (en portugués)</a>. Registra autorización, URL, rutas permitidas y responsable. Confirma los requisitos previos de arriba; nunca uses producción.</p>
 <pre><span class="c"># Lee las instrucciones locales antes de probar</span>
 <span class="k">cat</span> kit/COMECE-AQUI.md</pre>
   </div></div>
@@ -211,7 +211,7 @@ Backup de la copia</pre></div>
   </div></div>
   <div class="step"><div class="b">3</div><div>
     <h3>Lee las cinco brechas</h3>
-    <p>Sigue los documentos del 01 al 05 y registra evidencias sin contraseñas, tokens ni datos personales.</p><ol><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Restablecimiento de contraseña (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reseñas y comentarios (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Chatbot del sitio (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout y precio (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Correo y agente (en portugués)</a></li></ol>
+    <p>Sigue los documentos del 01 al 05 y registra evidencias sin contraseñas, tokens ni datos personales.</p><ol><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Restablecimiento de contraseña (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reseñas y comentarios (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Chatbot del sitio (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout y precio (en portugués)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Correo y agente (en portugués)</a></li></ol>
 <pre><span class="c"># Lee los cinco documentos en la terminal, si prefieres</span>
 <span class="k">cat</span> kit/brechas/*.md</pre>
   </div></div>
@@ -225,7 +225,7 @@ riesgo · corrección · reprueba · responsable</pre>
   </div></div>
   <div class="step"><div class="b">5</div><div>
     <h3>Usa el prompt en una copia de prueba</h3>
-    <p>Abre el <a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/prompts/pentest-do-seu-app.md">prompt de pentest e informe visual (en portugués)</a>. Copia el bloque e indica URL, rutas permitidas y aislamiento antes de cualquier acceso. Empieza por la lectura del código y las verificaciones pasivas; los cambios de estado deben ser escenarios simulados o pruebas locales ejecutadas por ti.</p>
+    <p>Abre el <a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/prompts/pentest-do-seu-app.md">prompt de pentest e informe visual (en portugués)</a>. Copia el bloque e indica URL, rutas permitidas y aislamiento antes de cualquier acceso. Empieza por la lectura del código y las verificaciones pasivas; los cambios de estado deben ser escenarios simulados o pruebas locales ejecutadas por ti.</p>
 <pre><span class="k">cat</span> kit/prompts/pentest-do-seu-app.md</pre>
   </div></div>
   <div class="step"><div class="b">6</div><div>
@@ -240,11 +240,11 @@ riesgo · corrección · reprueba · responsable</pre>
   <h2>Las cinco brechas</h2>
   <p class="sub">Para cada una, marca: aplicable, no aplicable o pendiente. Abre el documento para ver el escenario de prueba y la reprueba.</p>
   <div class="grid g3">
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Restablecimiento de contraseña (en portugués)</a></h3><p>Un ID enviado por el navegador puede elegir la cuenta equivocada al cambiar la contraseña. <strong>Corrección:</strong> En el servidor, deriva la cuenta solo del token, con expiración y consumo único, impidiendo dos usos simultáneos.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reseñas y comentarios (en portugués)</a></h3><p>El contenido guardado puede interpretarse como código en el navegador de quien lo lee. <strong>Corrección:</strong> Muestra los comentarios como texto y, si permites formato, filtra etiquetas y atributos con un sanitizador basado en una lista de permitidos.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Chatbot del sitio (en portugués)</a></h3><p>Las peticiones fuera del negocio pueden consumir tu cuota de respuestas. <strong>Corrección:</strong> Valida el asunto antes de responder e impón en el servidor límites de uso y presupuesto independientes del modelo.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout y precio (en portugués)</a></h3><p>El servidor puede aceptar como precio final un valor alterado por el comprador. <strong>Corrección:</strong> Calcula el total en el servidor y verifica pedido, valor, moneda y estado en la confirmación del pago.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Correo y agente (en portugués)</a></h3><p>El agente puede confundir instrucciones recibidas por correo con órdenes del dueño. <strong>Corrección:</strong> Trata los mensajes como datos, limita los permisos y exige confirmación humana para acciones sensibles en el ejecutor.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Restablecimiento de contraseña (en portugués)</a></h3><p>Un ID enviado por el navegador puede elegir la cuenta equivocada al cambiar la contraseña. <strong>Corrección:</strong> En el servidor, deriva la cuenta solo del token, con expiración y consumo único, impidiendo dos usos simultáneos.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reseñas y comentarios (en portugués)</a></h3><p>El contenido guardado puede interpretarse como código en el navegador de quien lo lee. <strong>Corrección:</strong> Muestra los comentarios como texto y, si permites formato, filtra etiquetas y atributos con un sanitizador basado en una lista de permitidos.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Chatbot del sitio (en portugués)</a></h3><p>Las peticiones fuera del negocio pueden consumir tu cuota de respuestas. <strong>Corrección:</strong> Valida el asunto antes de responder e impón en el servidor límites de uso y presupuesto independientes del modelo.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout y precio (en portugués)</a></h3><p>El servidor puede aceptar como precio final un valor alterado por el comprador. <strong>Corrección:</strong> Calcula el total en el servidor y verifica pedido, valor, moneda y estado en la confirmación del pago.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Correo y agente (en portugués)</a></h3><p>El agente puede confundir instrucciones recibidas por correo con órdenes del dueño. <strong>Corrección:</strong> Trata los mensajes como datos, limita los permisos y exige confirmación humana para acciones sensibles en el ejecutor.</p></div>
   </div>
 </div></section>
 

@@ -199,7 +199,7 @@ Backup of the copy</pre></div>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Prepare staging</h3>
-    <p>Read <a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/COMECE-AQUI.md">START HERE (in Portuguese)</a>. Record authorization, URL, allowed routes and the person in charge. Confirm the prerequisites above; never use production.</p>
+    <p>Read <a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/COMECE-AQUI.md">START HERE (in Portuguese)</a>. Record authorization, URL, allowed routes and the person in charge. Confirm the prerequisites above; never use production.</p>
 <pre><span class="c"># Read the local instructions before testing</span>
 <span class="k">cat</span> kit/COMECE-AQUI.md</pre>
   </div></div>
@@ -211,7 +211,7 @@ Backup of the copy</pre></div>
   </div></div>
   <div class="step"><div class="b">3</div><div>
     <h3>Read the five gaps</h3>
-    <p>Follow documents 01 to 05 and record evidence without passwords, tokens or personal data.</p><ol><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Password reset (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reviews and comments (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Site chatbot (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout and price (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Email and agent (in Portuguese)</a></li></ol>
+    <p>Follow documents 01 to 05 and record evidence without passwords, tokens or personal data.</p><ol><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Password reset (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reviews and comments (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Site chatbot (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout and price (in Portuguese)</a></li><li><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Email and agent (in Portuguese)</a></li></ol>
 <pre><span class="c"># Read the five documents in the terminal, if you prefer</span>
 <span class="k">cat</span> kit/brechas/*.md</pre>
   </div></div>
@@ -225,7 +225,7 @@ risk · fix · retest · owner</pre>
   </div></div>
   <div class="step"><div class="b">5</div><div>
     <h3>Use the prompt on a test copy</h3>
-    <p>Open the <a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/prompts/pentest-do-seu-app.md">pentest and visual report prompt (in Portuguese)</a>. Copy the block and provide the URL, allowed routes and isolation before any access. Start by reading the code and passive checks; state changes should be simulated scenarios or local tests run by you.</p>
+    <p>Open the <a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/prompts/pentest-do-seu-app.md">pentest and visual report prompt (in Portuguese)</a>. Copy the block and provide the URL, allowed routes and isolation before any access. Start by reading the code and passive checks; state changes should be simulated scenarios or local tests run by you.</p>
 <pre><span class="k">cat</span> kit/prompts/pentest-do-seu-app.md</pre>
   </div></div>
   <div class="step"><div class="b">6</div><div>
@@ -240,11 +240,11 @@ risk · fix · retest · owner</pre>
   <h2>The five gaps</h2>
   <p class="sub">For each one, mark: applicable, not applicable or pending. Open the document to see the test scenario and the retest.</p>
   <div class="grid g3">
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Password reset</a></h3><p>An ID sent by the browser can pick the wrong account during the password change. <strong>Fix:</strong> On the server, derive the account only from the token, with expiration and single use, preventing two simultaneous uses.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reviews and comments</a></h3><p>Saved content can be interpreted as code in the reader's browser. <strong>Fix:</strong> Show comments as text and, if you allow formatting, filter tags and attributes with a sanitizer based on an allowlist.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Site chatbot</a></h3><p>Off-topic requests can consume your response quota. <strong>Fix:</strong> Validate the subject before responding and enforce usage and budget limits on the server, independent of the model.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout and price</a></h3><p>The server may accept a value altered by the buyer as the final price. <strong>Fix:</strong> Calculate the total on the server and check order, value, currency and status when confirming the payment.</p></div>
-    <div class="card"><h3><a href="https://github.com/linnoff88-dev/invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Email and agent</a></h3><p>The agent may confuse instructions received by email with orders from the owner. <strong>Fix:</strong> Treat messages as data, limit permissions and require human confirmation for sensitive actions in the executor.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/01-reset-de-senha.md">Password reset</a></h3><p>An ID sent by the browser can pick the wrong account during the password change. <strong>Fix:</strong> On the server, derive the account only from the token, with expiration and single use, preventing two simultaneous uses.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/02-avaliacoes-e-comentarios.md">Reviews and comments</a></h3><p>Saved content can be interpreted as code in the reader's browser. <strong>Fix:</strong> Show comments as text and, if you allow formatting, filter tags and attributes with a sanitizer based on an allowlist.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/03-chatbot-do-site.md">Site chatbot</a></h3><p>Off-topic requests can consume your response quota. <strong>Fix:</strong> Validate the subject before responding and enforce usage and budget limits on the server, independent of the model.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/04-checkout-e-preco.md">Checkout and price</a></h3><p>The server may accept a value altered by the buyer as the final price. <strong>Fix:</strong> Calculate the total on the server and check order, value, currency and status when confirming the payment.</p></div>
+    <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-invada-seu-proprio-app/blob/main/kit/brechas/05-email-e-agente.md">Email and agent</a></h3><p>The agent may confuse instructions received by email with orders from the owner. <strong>Fix:</strong> Treat messages as data, limit permissions and require human confirmation for sensitive actions in the executor.</p></div>
   </div>
 </div></section>
 
