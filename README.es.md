@@ -2,7 +2,7 @@
 
 # Invada seu próprio app — kit defensivo
 
-[![Invada seu próprio app](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/es/)
+[![Invada seu próprio app](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/)](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
